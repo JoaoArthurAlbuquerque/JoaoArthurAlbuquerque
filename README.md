@@ -1,9 +1,9 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:147DFC&height=180&section=header&text=Arthur%20Albuquerque&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=38" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:0A4FB0,100:147DFC&height=230&section=header&reversal=true&text=Arthur%20Albuquerque&fontSize=46&fontColor=ffffff&stroke=9EC9FF&strokeWidth=1&animation=scaleIn&fontAlignY=38&desc=c%C3%B3digo%20%C2%B7%20design%20%C2%B7%20dados&descSize=17&descAlignY=58&descColor=CFE4FF" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=147DFC&center=true&vCenter=true&width=500&height=45&lines=Desenvolvedor+Full+Stack;Analista+de+Sistemas;Apaixonado+por+UI%2FUX;Explorador+de+Dados+%F0%9F%93%8A" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=1600&color=147DFC&center=true&vCenter=true&letterSpacing=2px&width=520&height=45&lines=Desenvolvedor+Full+Stack;Analista+de+Sistemas;Apaixonado+por+UI%2FUX;Explorador+de+Dados+%F0%9F%93%8A" alt="Typing SVG" />
 </p>
 
 <p align="center">
@@ -102,5 +102,5 @@ const arthur = {
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:147DFC,100:0D1117&height=120&section=footer&text=Obrigado%20pela%20visita!%20&fontSize=20&fontColor=ffffff&fontAlignY=70" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:147DFC,50:0A4FB0,100:0D1117&height=140&section=footer&reversal=true&text=Obrigado%20pela%20visita!%20%E2%9C%A8&fontSize=22&fontColor=ffffff&fontAlignY=72&animation=twinkling" />
 </p>
