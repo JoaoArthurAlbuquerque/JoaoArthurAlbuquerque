@@ -35,7 +35,7 @@ const arthur = {
 
 ## // Residências & Projetos
 
-> Formação em **ADS na UNIT** e vivências em ambientes de inovação como **Porto Digital** e **SiDi**,
+> Formação em **ADS na UNIT** e vivências em ambientes de inovação como **Porto Digital**, **Senac** e **Cesar School**,
 > onde tirei ideias do papel em times multidisciplinares, unindo produto, dados e impacto real.
 
 <table>
